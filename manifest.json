@@ -1,9 +1,9 @@
 {
   "web": {
-    "version": "1.0.8",
-    "url": "https://tellus-india.github.io/aio-price-tag/1.0.8.zip",
-    "sha256": "9b5b083108bc525c6041647964e58829db79f90ae824da95478da8370343b2b3",
-    "sig": "qYAL3KKT8wKsQF51mYIDX4MH1zuLBt+zb4IqfN62cya2+BYaWOOKGEUemDF0I4E8Q7C8Vpo+yAxWBCTjHTTaDw=="
+    "version": "1.0.9",
+    "url": "https://tellus-india.github.io/aio-price-tag/1.0.9.zip",
+    "sha256": "fff5ce148760cea0d93239fe936752a83617a2cc48b21eaabeb862c5da16048a",
+    "sig": "n7yCwFEOuHI+Gg4y51WjXboYhjjWErkKOb0Xz7fc3Vp7A7gV2bhHp8yMytE9T1QKqCHIEIdR88Uvisg0mCvWBQ=="
   },
   "apk": {
     "versionCode": 5,
